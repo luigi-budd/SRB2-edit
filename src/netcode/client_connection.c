@@ -488,7 +488,7 @@ static void CL_DrawConnectionStatus(void)
 						{
 							if (count >= numplayers) break;
 							
-							V_DrawThinString(x+1, y, V_ALLOWLOWERCASE|V_6WIDTHSPACE|V_GRAYMAP, "(Player left)");
+							V_DrawThinString(x+1, y, V_ALLOWLOWERCASE|V_GRAYMAP, "(Player D/C or Bot)");
 							
 							y += 9;
 							count++;

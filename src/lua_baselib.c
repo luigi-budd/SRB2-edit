@@ -3448,7 +3448,7 @@ static int lib_sStartSoundAtVolume(lua_State *L)
 		if (!GetValidSoundOrigin(L, &origin))
 			return LUA_ErrInvalid(L, "mobj_t/sector_t");
 
-	if (!player || P_IsLocalPlayer(player))
+	if (!player || (player == &players[displayplayer] || player == &players[secondarydisplayplayer]))
 		S_StartSoundAtVolume(origin, sound_id, volume);
 	return 0;
 }
